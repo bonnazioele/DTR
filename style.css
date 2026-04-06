@@ -1,0 +1,313 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 900px;
+}
+
+.clock {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+/* Target Hours Section */
+.target-hours-section {
+    margin: 15px 0;
+    padding: 15px;
+    background-color: #e9ecef;
+    border-radius: 4px;
+}
+
+.target-hours-section label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.target-hours-section input {
+    padding: 8px;
+    font-size: 1em;
+    width: 100px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.target-hours-section select {
+    padding: 8px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+/* Hours Summary */
+.hours-summary {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #d4edda;
+    border-radius: 4px;
+    border: 1px solid #c3e6cb;
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.summary-item .label {
+    font-size: 0.9em;
+    color: #495057;
+    margin-bottom: 5px;
+}
+
+.summary-item .value {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #212529;
+}
+
+/* Manual Entry Section */
+.manual-entry-section {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #fff3cd;
+    border-radius: 4px;
+    border: 1px solid #ffeeba;
+}
+
+.manual-entry-section h3 {
+    margin-top: 0;
+    color: #856404;
+}
+
+.manual-entry-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.form-group label {
+    font-size: 0.9em;
+    margin-bottom: 5px;
+    color: #495057;
+}
+
+.form-group input {
+    padding: 8px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Delete Button */
+.delete-btn {
+    padding: 5px 10px;
+    font-size: 0.8em;
+    background-color: #dc3545;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .hours-summary {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .manual-entry-form {
+        flex-direction: column;
+    }
+    
+    .form-group {
+        width: 100%;
+    }
+    
+    .form-group input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* ==================== Authentication Styles ==================== */
+
+/* Auth Container */
+.auth-container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+.auth-form h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.auth-form .form-group {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.auth-form .form-group input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.auth-form button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.switch-auth {
+    margin-top: 15px;
+    color: #6c757d;
+}
+
+.switch-auth a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.switch-auth a:hover {
+    text-decoration: underline;
+}
+
+/* User Header */
+.user-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.user-header h1 {
+    margin: 0;
+    font-size: 1.5em;
+}
+
+.user-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#welcomeUser {
+    font-weight: bold;
+    color: #007bff;
+}
+
+#userSwitcher {
+    padding: 8px;
+    font-size: 0.9em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.logout-btn {
+    background-color: #6c757d;
+}
+
+.logout-btn:hover {
+    background-color: #5a6268;
+}
+
+/* User Switcher in Auth Section */
+#loginSection h1 {
+    margin-bottom: 30px;
+}
+
+/* Pagination Styles */
+.pagination {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.pagination button {
+    padding: 5px 10px;
+    font-size: 0.9em;
+    min-width: 40px;
+}
+
+.pagination .page-number {
+    padding: 5px 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.pagination .page-number.active {
+    background-color: #007bff;
+    color: white;
+    border-radius: 4px;
+}
+
